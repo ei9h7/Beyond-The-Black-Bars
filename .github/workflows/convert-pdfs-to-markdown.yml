@@ -1,6 +1,7 @@
 name: Convert source PDFs to searchable Markdown
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main

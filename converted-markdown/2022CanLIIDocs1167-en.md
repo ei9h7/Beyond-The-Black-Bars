@@ -7,10 +7,9 @@
 
 ---
 
-## Page 1
+## Source page 1 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 The Sedona Conference Journal
 
  Volume 23                                         2022
@@ -33,13 +32,13 @@ Discovery, Third Edition, 23 SEDONA CONF. J. 161 (2022).
 Copyright 2022, The Sedona Conference
 
 For this and additional publications see: https://thesedonaconference.org/publications.
+```
 
 ---
 
-## Page 2
+## Source page 2 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 THE SEDONA CANADA PRINCIPLES
 ADDRESSING ELECTRONIC DISCOVERY, THIRD EDITION
 
@@ -70,13 +69,13 @@ Canada)
 
           Copyright 2022, The Sedona Conference.
                      All Rights Reserved.
+```
 
 ---
 
-## Page 3
+## Source page 3 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 162             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    “Sedona Canada” is a registered trademark in the Canadian
@@ -97,13 +96,13 @@ website.
      The Sedona Conference, The Sedona Canada Princi-
         ples   Addressing   Electronic   Discovery,  Third
        Edition, 23 SEDONA CONF. J. 161 (2022).
+```
 
 ---
 
-## Page 4
+## Source page 4 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           163
 
                        PREFACE
@@ -138,13 +137,13 @@ courts in several jurisdictions and their recognition in provincial
 rules of procedure created a responsibility that the drafters of
 this Third Edition have taken seriously. As a result, the drafting
 team and editors carefully considered all the changes that have
+```
 
 ---
 
-## Page 5
+## Source page 5 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 164             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 been made and the impact they may have on the litigation pro-
@@ -174,13 +173,13 @@ Craig Weinlein
 Executive Director
 The Sedona Conference
 January 2022
+```
 
 ---
 
-## Page 6
+## Source page 6 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           165
 
                  TABLE OF CONTENTS
@@ -215,13 +214,13 @@ II.   PRINCIPLES AND COMMENTARY ................................... 174
         produce relevant electronically stored
          information that is reasonably accessible in terms
           of cost and burden. .............................................. 232
+```
 
 ---
 
-## Page 7
+## Source page 7 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 166             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
       Principle 6.   A party should not be required,
@@ -256,13 +255,13 @@ II.   PRINCIPLES AND COMMENTARY ................................... 174
          another party’s failure to meet its discovery
          obligations with respect to electronically stored
          information.  ......................................................... 312
+```
 
 ---
 
-## Page 8
+## Source page 8 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           167
 
       Principle 12.    The reasonable costs of all phases of
@@ -272,13 +271,13 @@ II.   PRINCIPLES AND COMMENTARY ................................... 174
          appropriate for the parties to arrive at a different
           allocation of costs on an interim basis, by either
         agreement or court order. ................................... 324
+```
 
 ---
 
-## Page 9
+## Source page 9 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 168             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
                                I.   INTRODUCTION
@@ -314,13 +313,13 @@ now working from home and have developed new ways in
 which to communicate that we never before thought were pos-
 sible. Our clients’ businesses and the ways that they create,
 manage, and use their data have changed dramatically. In the
+```
 
 ---
 
-## Page 10
+## Source page 10 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           169
 
 eDiscovery arena, we now need to consider different data
@@ -355,13 +354,13 @@ minology in this document.
    In 2021, we are addressing the interplay between eDiscovery
 and developing privacy regimes in Canada, and the role of in-
 formation governance to facilitate eDiscovery.
+```
 
 ---
 
-## Page 11
+## Source page 11 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 170             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    These are just a few of the many changes contained in the
@@ -397,13 +396,13 @@ unevenly matched.
 ciple has been updated to consider the role of Information Gov-
 ernance and Records Management in facilitating the discovery
 process. New case law has been added as examples of the use of
+```
 
 ---
 
-## Page 12
+## Source page 12 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           171
 
 backup media to collect ESI when the requisite data is not avail-
@@ -439,13 +438,13 @@ information, and to encourage more innovative approaches, in-
 cluding using more technology such as TAR and better redac-
 tion tools. The privacy section has been updated with new case
 law  related  to  social media, the General Data Protection
+```
 
 ---
 
-## Page 13
+## Source page 13 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 172             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 Regulation (GDPR) that came into force in the European Union
@@ -484,13 +483,13 @@ reflect the rising costs and potential liabilities associated with
 the discovery of ESI. The increased use in technology due
 to world events like COVID-19 has created an explosion of
 digital
+```
 
 ---
 
-## Page 14
+## Source page 14 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           173
 
 information, and the costs of eDiscovery will also increase due
@@ -506,13 +505,13 @@ Kathryn Manning
 David Outerbridge
 Nicholas Trottier
 Susan Wortzman
+```
 
 ---
 
-## Page 15
+## Source page 15 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 174             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
                  II.   PRINCIPLES AND COMMENTARY
@@ -552,13 +551,13 @@ natural person, such as facial images or dactyloscopic (fingerprint) data, see
 ibid at 274.
    3.  Personal Information Protection and Electronic Documents Act, SC 2000, c
 5. [PIPEDA].
+```
 
 ---
 
-## Page 16
+## Source page 16 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           175
 
 computer system or other similar device. It includes a display,
@@ -597,13 +596,13 @@ information, then it is incumbent upon them to develop a mechanism by
 which that can be done. The interests of broad disclosure in a modern context
 require, in my view, the production of the information in the electronic for-
 mat when it is available.”
+```
 
 ---
 
-## Page 17
+## Source page 17 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 176             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 prerequisite to production, regardless of the form of record. For
@@ -641,13 +640,13 @@ to 30.10, whether or not privilege is claimed in respect of the document.
  10.  Reichmann v Toronto Life Publishing Co., 1988 CanLII 4644 (ON SC).
  11.  Northwest Mettech Corp. v Metcon Service Ltd., 1996 CanLII 1056 at para
 10 (BC SC).
+```
 
 ---
 
-## Page 18
+## Source page 18 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           177
 
 defendants to produce an affidavit verifying all of the files on
@@ -684,13 +683,13 @@ my view, detract from its value . . . .”
  13.  JEP v ECB, 2019 BCSC 786 (CanLII) at para 86.
  14.  Hodgson v Coast Storage and Containers Ltd., 2020 BCHRT 55 para 57
 [Hodgson].
+```
 
 ---
 
-## Page 19
+## Source page 19 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 178             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
       the supplier for goods and services rendered for the
@@ -725,13 +724,13 @@ my view, detract from its value . . . .”
       ments in her possession with all associated metadata
        intact evidencing the author, creation, and modifica-
        tion dates of the agreements, stock research and
+```
 
 ---
 
-## Page 20
+## Source page 20 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           179
 
        analysis, and confidential work product allegedly
@@ -771,13 +770,13 @@ c 10, and SNWT 2011, c 13. Manitoba’s legislation is titled: Electronic Com-
 merce and Information Act, CCSM 2000 c E55. Saskatchewan’s legislation is
 entitled: Electronic Information and Documents Act, SS 2000, c E-7.22.Québec’s
 legislation is the Québec Information Technology Act.
+```
 
 ---
 
-## Page 21
+## Source page 21 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 180             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 related to the admissibility of records, except the rules relating
@@ -817,13 +816,13 @@ nology Act; s 5, 6 and 7.
  17.  Marcotte v Longueuil (City), 2009 SCC 43 (CanLII); Totol Vision Enter-
 prises Inc. v 689720 BC Ltd, 2006 BCSC 639 (CanLII) at para 36; Abrams v
 Abrams, 2010 ONSC 2703 (CanLII).
+```
 
 ---
 
-## Page 22
+## Source page 22 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           181
 
    The principle of proportionality is a reaction to delays and
@@ -863,13 +862,13 @@ tionality_in_Electronic_Disclosure_and_Discovery>.
  20.  Siemens, supra note 18; Hryniak v Mauldin, 2014 SCC 7 (CanLII)
 [Hryniak]; see also <https://canliiconnects.org/en/summaries/27537> for a dis-
 cussion on the key points of Siemens.
+```
 
 ---
 
-## Page 23
+## Source page 23 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 182             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 are often used by a party seeking to reduce disclosure obliga-
@@ -907,13 +906,13 @@ citing N. Smith J in More Marine Ltd. v Shearwater Marine Ltd., 2011 BCSC 166
  23.  L’Abbé v Allen-Vanguard, 2011 ONSC 7575 (CanLII) at para 24 [L’Abbé]:
 “efficiency and cost effectiveness in production and discovery should be a
 mutual goal. Questions of relevance and privilege must be answered of
+```
 
 ---
 
-## Page 24
+## Source page 24 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           183
 
 Siemens: “Now as we approach the fifth anniversary of the Rule
@@ -951,13 +950,13 @@ ented problem solving by the parties and their respective counsel.”
 emphasizing the overriding importance of maintaining proportionality
 within legal proceedings.
  26.  L’Abbé, supra note 23 at para 41.
+```
 
 ---
 
-## Page 25
+## Source page 25 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 184             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 confidentiality, outweigh the likely probative value of the doc-
@@ -998,13 +997,13 @@ tial) Contractors Ltd., 2010 ONSC 6290 (CanLII) at para 15.
  30.  Sherman v Gordon, 2009 CanLII 71722 (ON SC) (“The concept of pro-
 portionality has to apply in the context of the litigants’ use of court time as
 well as to the expenditure of their funds.”).
+```
 
 ---
 
-## Page 26
+## Source page 26 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           185
 
    The Chief Justice of the Supreme Court of British Columbia
@@ -1042,13 +1041,13 @@ tronic_evidence_project/Electronic%20Evidence%20July%201%202006.pdf>.
  32.   Ibid.
  33.  Nova Scotia (Attorney General) v Royal & Sun Alliance Insurance Co. of
 Canada, 2003 NSSC 227 (CanLII) at para 8.
+```
 
 ---
 
-## Page 27
+## Source page 27 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 186             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 the cost and time involved, to the nature and complexity of the
@@ -1086,13 +1085,13 @@ the orderly conduct of proceedings,” according to section 19
  37.  Entreprises Robert Mazeroll Ltée c Expertech - Batisseur de réseaux Inc.,
 2005 IIJCan 131 (CanLII) (QC CQ).
  38.  Parsons c. Communimed Inc., 2005 CanLII 11855 (QC CQ).
+```
 
 ---
 
-## Page 28
+## Source page 28 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           187
 
 CCP paragraph 1, the application of the proportionality rule re-
@@ -1132,13 +1131,13 @@ ants, 2014 CanLII 17167 at para 13 (ON SC) [Hudson]; Kaladjian, supra note 19
 at paras 62–64. But see HMQ (Ontario) v Rothmans Inc., 2011 ONSC 1083 (Can-
 LII).
  42.  Araya v Nevsun Resources Inc., 2019 BCSC 1912 (CanLII) [Araya].
+```
 
 ---
 
-## Page 29
+## Source page 29 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 188             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 three unredacted versions of the produced documents. The ap-
@@ -1176,13 +1175,13 @@ use of the chart to structure proportionality arguments.44
 Association <http: //www.oba.org/en/publicaffairs_en/e-discovery/model_
 precedents.aspx>.
  44.  Guestlogix v Hayter, 2010 ONSC 4384 (CanLII).
+```
 
 ---
 
-## Page 30
+## Source page 30 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           189
 
        of the relevance of the data, and although the data is
@@ -1220,13 +1219,13 @@ ate procedures for adjudication. As stated at paragraphs 28-29:
 
  45.  Hryniak, supra note 20 at para 87.
  46.  Ibid at paras 23–33.
+```
 
 ---
 
-## Page 31
+## Source page 31 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 190             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    Noting that the proportionality principle  is reflected in
@@ -1264,13 +1263,13 @@ Principle 3.    As soon as litigation or investigation is
  47.  Szeto, supra note 21, cited at Hryniak, supra note 20 at para 31.
  48.  Manitoba Rules; see also Ontario Rules, r 76 presenting a Simplified Pro-
 cedure applicable to most civil actions involving less than $100,000.
+```
 
 ---
 
-## Page 32
+## Source page 32 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           191
 
   Comment 3.a. Scope of Preservation Obligation
@@ -1309,13 +1308,13 @@ gations to meet regulatory and statutory record keeping are outside the
 scope of The Sedona Canada Principles Addressing Electronic Discovery.
  50.  Data map: A document or visual representation that records the phys-
 ical or network location and format of an organization’s data. Information
+```
 
 ---
 
-## Page 33
+## Source page 33 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 192             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 useful starting point for this exercise. In the absence of such, a
@@ -1355,13 +1354,13 @@ maximize the value of an organization’s information while minimizing asso-
 ciated risks by incorporating the requirements of: (1) eDiscovery, (2) records
 and in-formation management, and (3) privacy/security, into the process of
 making decisions about information. See ibid at 322.
+```
 
 ---
 
-## Page 34
+## Source page 34 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           193
 
 incorporated information governance into its diagram in 200752
@@ -1400,13 +1399,13 @@ ing the Canadian Judicial Council, the Canadian General Standards Board,
 the Competition Bureau and various provinces. The Sedona Canada Work-
 ing Group favors continuing efforts to reach consensus on principles, proto-
 cols, and best practices in information governance and eDiscovery.
+```
 
 ---
 
-## Page 35
+## Source page 35 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 194             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 ESI, and establishing processes to identify, locate, preserve, re-
@@ -1444,13 +1443,13 @@ ate serious problems.”55
 about a page and classifying the page content, online <https://developers.
 google.com/search/docs/guides/intro-structured-data>.
  55.  Siemens, supra note 18 at paras 135–38.
+```
 
 ---
 
-## Page 36
+## Source page 36 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           195
 
   Comment 3.c. Response Regarding Litigation Preservation
@@ -1493,13 +1492,13 @@ that as retention policies and preservation plans serve two different pur-
 poses, organizations may need to act promptly at the outset of possible liti-
 gation to suspend automatic electronic file destruction policies in order to
 preserve evidence.
+```
 
 ---
 
-## Page 37
+## Source page 37 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 196             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 subsequent claims of spoliation.58 A proactive preservation plan
@@ -1539,13 +1538,13 @@ the extent the presumption in Rule 14.08, of Rule 14 - Disclosure and Discov-
 ery in General, is rebutted.
  60.  In contrast to the extensive case law and commentary in the United
 States, the law regarding preservation of electronic documents in Canada is
+```
 
 ---
 
-## Page 38
+## Source page 38 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           197
 
 more targeted preservation.61 That said, parties that repeatedly
@@ -1586,13 +1585,13 @@ sonably anticipates litigation.”
  61.  Drywall Acoustic, Lathing and Insulation, Local 675 Pension Fund (Trus-
 tees) v SNC Lavalin Group Inc., 2014 ONSC 660 [Drywall Acoustic] at paras 111-
 112.
+```
 
 ---
 
-## Page 39
+## Source page 39 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 198             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
       executive team has been harassing one of his admin-
@@ -1625,13 +1624,13 @@ tees) v SNC Lavalin Group Inc., 2014 ONSC 660 [Drywall Acoustic] at paras 111-
      team made the correct choice to cast a broader net in
       preserving data generated by all three parties until
       they could satisfy the scope of their initial review.
+```
 
 ---
 
-## Page 40
+## Source page 40 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           199
 
   Comment 3.e. Notice to Affected Persons in Common Law
@@ -1672,13 +1671,13 @@ Sedona Conference <https://thesedonaconference.org/publication/Commen
 tary_on_Legal_Holds>.
  64.  See the ‘Key Factors to be Considered’ when determining the scope of
 a particular hold, which include (i) the issues in dispute; (ii) accessibility; (iii)
+```
 
 ---
 
-## Page 41
+## Source page 41 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 200             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    The legal hold notice only needs to be sent to “affected” per-
@@ -1717,13 +1716,13 @@ on Legal Holds,” supra note 63 at pp 391–95.
 “Materials for use by the Court-Model Document #5-6,” online: Ontario Bar
 Association <http: //www.oba.org/en/publicaffairs_en/e-discovery/model_
 precedents.aspx>.
+```
 
 ---
 
-## Page 42
+## Source page 42 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           201
 
 documents subject to the legal hold on a shared FTP67 site, then
@@ -1761,13 +1760,13 @@ ered.
 
  67.  FTP: File Transfer Protocol. See “Sedona Conference Glossary,” supra
 note 1 at 311.
+```
 
 ---
 
-## Page 43
+## Source page 43 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 202             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
         Illustration ii. A former employee is suspected of hav-
@@ -1804,13 +1803,13 @@ serve electronic documents in advance of litigation. However,
 the Superior Court had recognized the existence of an implicit
 obligation to preserve evidence based on the general obligation
 of parties to refrain from acting with the intent of causing
+```
 
 ---
 
-## Page 44
+## Source page 44 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           203
 
 prejudice to another person or behaving in an excessive or un-
@@ -1849,13 +1848,13 @@ Guidelines” (2020) 21 Sedona Conf J 577 [“Sedona Canada Commentary on
 Privacy and Information Security”].
  70.  Personal Information Protection and Electronic Documents Act, SC 2000, c
 5., s 3 [PIPEDA].
+```
 
 ---
 
-## Page 45
+## Source page 45 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 204             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    Canadian private sector privacy legislation generally re-
@@ -1892,13 +1891,13 @@ sector.
 
 
  71.   Ibid.
+```
 
 ---
 
-## Page 46
+## Source page 46 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           205
 
    In the European Union, the governing privacy law is the
@@ -1935,13 +1934,13 @@ Repealing Directive 95/46/EC [2016] OJ, L119/1 [GDPR], online <EUR-Lex -
 “processing” such data, including retaining it in situ outside of a routine
 schedule, or copying, moving or otherwise targeting it. . . .” See “Commen-
 tary on Legal Holds,” supra note 63.
+```
 
 ---
 
-## Page 47
+## Source page 47 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 206             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
   Comment 3.h. Extreme Preservation Measures Are Not
@@ -1981,13 +1980,13 @@ duced to its own computer expert for a computer forensic analysis”; and at
 para 36: “Without some indication that the application of the interesting tech-
 nology might result in relevant and previously undisclosed documents, the
 privacy interests of the third parties and the avoidance of unnecessary and
+```
 
 ---
 
-## Page 48
+## Source page 48 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           207
 
 images of devices including laptops, phones, and tablets is often
@@ -2026,13 +2025,13 @@ can be done.”
 facturing Processes Ltd & Ors, [1975] EWCA Civ 12, [1976] 1 All ER 779.
  78.  Celanese Canada Inc. v Murray Demolition Corp., 2006 SCC 36 (CanLII)
 [Celanese Canada].
+```
 
 ---
 
-## Page 49
+## Source page 49 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 208             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 the plaintiffs for Anton Piller relief in CIBC World Markets Inc. v.
@@ -2070,13 +2069,13 @@ aside on the grounds that the discovery that one employee had his computer
 erased was not sufficient basis to find grave risk that the defendants would
 destroy evidence.
  82.  Portus Alternative Asset Management Inc. (Re), 2005 28 OSC Bull 2670.
+```
 
 ---
 
-## Page 50
+## Source page 50 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           209
 
 or destroy any records without the receiver’s consent. The debt-
@@ -2114,13 +2113,13 @@ normally used by the system—a procedure that could paralyze
 
 
  83.  Sparks v Dube, 2011 NBBR 40.
+```
 
 ---
 
-## Page 51
+## Source page 51 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 210             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 the party’s ability to conduct ongoing business. A party’s
@@ -2161,13 +2160,13 @@ preserve what he knows, or reasonably should know, is relevant in an action.
 The process of discovery of documents in a civil action is central to the con-
 duct of a fair trial and the destruction of relevant documents undermines the
 prospect of a fair trial.”
+```
 
 ---
 
-## Page 52
+## Source page 52 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           211
 
 purchase new backup media or additional storage space until
@@ -2207,13 +2206,13 @@ contain in excess of one terabyte of information.”
 active in the sense that they cannot be readily accessed by a user on the active
 computer system. Examples of offline data sources include backup tapes,
 floppy diskettes, CDs, DVDs, portable hard drives, USB devices, etc.
+```
 
 ---
 
-## Page 53
+## Source page 53 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 212             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 data on the party’s systems.87 These steps may include notifying
@@ -2251,13 +2250,13 @@ clear that the burden of showing that Merck’s production is inadequate lies
 on Apotex, who made that allegation. Apotex must show that documents
 exist, that they are in the possession or control of Merck and that the docu-
 ments are relevant.”
+```
 
 ---
 
-## Page 54
+## Source page 54 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           213
 
       employee sues for wrongful dismissal. During the
@@ -2293,13 +2292,13 @@ backup data.
      on which servers. The events at issue happened over
       a six-month period, and the party determines that if
        there were emails, they should most likely appear in
+```
 
 ---
 
-## Page 55
+## Source page 55 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 214             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
       the middle of the period. Therefore, it would be rea-
@@ -2337,13 +2336,13 @@ shared data that is potentially relevant.90
 
 
  90.  Drywall Acoustic, supra note 61 at paras 111–12.
+```
 
 ---
 
-## Page 56
+## Source page 56 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           215
 
       should work with the IT department to include these
@@ -2384,13 +2383,13 @@ into a format for the eventual loading into a review platform. It may also
 entail identification of duplicates/de-duplication. Processing can also in-
 volve steps to deal with documents that require special treatment, such as
 encrypted  or  password-protected  files.  Parties should  avoid making
+```
 
 ---
 
-## Page 57
+## Source page 57 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 216             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 review and production of documents;94 the determination of
@@ -2430,13 +2429,13 @@ every stage of the proceeding to achieve any progress in moving the case for-
 ward. I take exception to this. In contrast with other features of the civil liti-
 gation process in Ontario, the discovery of documents operates through a
 unilateral obligation on the part of each party to disclose  all relevant
+```
 
 ---
 
-## Page 58
+## Source page 58 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           217
 
 “Common sense and proportionality” have been described as
@@ -2476,13 +2475,13 @@ in accordance with the Ontario Guidelines.
        e)  any other information intended to result in the expeditious and
            cost-effective completion of the discovery process in a manner that
              is proportionate to the importance and complexity of the action.
+```
 
 ---
 
-## Page 59
+## Source page 59 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 218             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 agree on a case protocol, in a new chapter regarding case man-
@@ -2522,13 +2521,13 @@ Documents, or this Rule 16.” See Annapolis Group Inc. v Halifax Regional Mu-
 nicipality, 2019 NSSC 264 (CanLII).
 101.  For a sample discovery agreement and other model documents, see
 OBA, Model Precedents; “Commentary on Legal Holds,” supra note 63.
+```
 
 ---
 
-## Page 60
+## Source page 60 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           219
 
    The planning process may vary greatly, depending upon the
@@ -2567,13 +2566,13 @@ paras 55–56.
 1496348 Ontario Ltd., 2012 ONSC 4897 (CanLII) [Petrasovic]; Siemens, supra
 note 18; Hryniak, supra note 20; 1414614 Ontario Inc. v International Clothiers
 Inc., 2013 ONSC 4821 (CanLII) [International Clothiers].
+```
 
 ---
 
-## Page 61
+## Source page 61 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 220             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 parties should agree upon the production format, file naming,
@@ -2610,13 +2609,13 @@ disputes, which may be costly and time consuming.
       email of twelve production managers, and uses a long
          list of search terms drafted by in-house counsel to cull
       the  data.  Outside  counsel  spend  six  months
+```
 
 ---
 
-## Page 62
+## Source page 62 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           221
 
       reviewing the data before it is produced, almost a
@@ -2655,13 +2654,13 @@ discovery plan and to engage in ongoing dialogue.”
 at para 37 in which the Master stated his view that discovery plans should
 be flexible. “In a perfect world, the discovery plan would be a living breath-
 ing process, modified, adapted and updated as necessary.”
+```
 
 ---
 
-## Page 63
+## Source page 63 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 222             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 unanticipated technical issues. In some situations, the volume
@@ -2699,13 +2698,13 @@ iar with the organization’s network, email, communication, and
 
 106.  Kariouk, supra note 103 at para 42.
 107.  International Clothiers, supra note 104 at para 20.
+```
 
 ---
 
-## Page 64
+## Source page 64 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           223
 
 backup systems. These individuals may also attend the discov-
@@ -2745,13 +2744,13 @@ they had been asked, this should be the subject of discussion between coun-
 sel, before the Court was asked to adjudicate further on it. That aspect of Air
 Canada’s present motion was therefore set aside to allow for such discus-
 sion.”
+```
 
 ---
 
-## Page 65
+## Source page 65 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 224             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 treated as secondary (e.g., in a phased plan), what kinds of files
@@ -2789,13 +2788,13 @@ the names of key players, timelines, key data types, key systems
 should be made to discuss and agree on these issues.
    Parties and counsel should agree on (1) the use of selection
 criteria as a means to extract targeted, high-value data; (2) the
+```
 
 ---
 
-## Page 66
+## Source page 66 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           225
 
 type(s) and form(s) of selection criteria to be used; (3) a process
@@ -2829,13 +2828,13 @@ ularly exchange sophisticated litigation load files should not as-
 sume that this will be acceptable to all parties. The principles of
 proportionality and cooperation should inform parties’ discus-
 sions on these matters.
+```
 
 ---
 
-## Page 67
+## Source page 67 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 226             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
   Comment 4.c.iv. Review Process
@@ -2874,13 +2873,13 @@ exchanged—for example, which document types will not be
 
 109.  The Sedona Conference, “Best Practices Commentary on the Use of
 Search and Retrieval Methods in E-Discovery” (2013) 15 Sedona Conf J 217.
+```
 
 ---
 
-## Page 68
+## Source page 68 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           227
 
 exchanged in original digital format and instead exchanged as
@@ -2918,13 +2917,13 @@ fusion. It may be that Health Canada has an indexing and identification sys-
 tem that it would be appropriate to adopt.”
 112.  PDF: Portable Document Format. See “Sedona Conference Glossary,”
 supra note 1 at 353.
+```
 
 ---
 
-## Page 69
+## Source page 69 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 228             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
   Comment 4.c.vi. Timing
@@ -2965,13 +2964,13 @@ agreed that productions would be exchanged in TIFF. The Court found that
 there would be no hardship or difficulty in providing the documents in orig-
 inal digital format; and, that while important, discovery plans can be modi-
 fied.
+```
 
 ---
 
-## Page 70
+## Source page 70 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           229
 
 objectives, good record keeping, open communication, and
@@ -3009,13 +3008,13 @@ of  the minds. The purpose  is  to  facilitate  proportionate
 
 
 115.  International Clothiers, supra note 104.
+```
 
 ---
 
-## Page 71
+## Source page 71 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 230             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 discovery, not to create roadblocks. Open and good-faith shar-
@@ -3053,13 +3052,13 @@ to opposing counsel with a timeline for agreement on its terms.
 
 116.   If search terms include terms that may be considered trade secrets,
 only then would they be excluded, on grounds of confidentiality.
+```
 
 ---
 
-## Page 72
+## Source page 72 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           231
 
 If no response is received, the draft discovery plan may form the
@@ -3098,13 +3097,13 @@ Company v Sharp, 2010 ONSC 2878 (CanLII) [TELUS].
 121.  International Clothiers, supra note 104; Siemens, supra note 18.
 122.  Corbett, supra note 104; Petrasovic, supra note 104; Siemens, supra note
 18.
+```
 
 ---
 
-## Page 73
+## Source page 73 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 232             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 Procedure Rule 16, which include an obligation to perform all
@@ -3143,13 +3142,13 @@ are often assumed to be “not reasonably accessible” simply
 
 
 123.  Velsoft, supra note 41.
+```
 
 ---
 
-## Page 74
+## Source page 74 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           233
 
 because they are more difficult to deal with than other data
@@ -3189,13 +3188,13 @@ backup tapes containing voluminous records of email communication. The
 defendant, a former employee of the plaintiff insurance broker, brought a
 motion for the production of these backup tapes. The plaintiffs sought to
 fend off this order by citing the onerousness and expense of reviewing and
+```
 
 ---
 
-## Page 75
+## Source page 75 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 234             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    To enable the court to perform that cost-benefit analysis,
@@ -3234,13 +3233,13 @@ Justice Turnbull ultimately held that while the cost of this order was excep-
 tional, it was not disproportionate in light of the correspondingly sizeable
 breadth of litigation and damage amount claimed by the plaintiffs.
 126.  Murphy et al v Bank of Nova Scotia et al, 2013 NBQB 316 (CanLII).
+```
 
 ---
 
-## Page 76
+## Source page 76 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           235
 
    In Hudson v. ATC Aviation Technical Consultants,127 the Master
@@ -3278,13 +3277,13 @@ cost-benefit  analysis  in every case—weighing  the  cost  of
 
 127.  Hudson, supra note 41.
 128.  Park v Mullin, 2005 BCSC 1813 (CanLII).
+```
 
 ---
 
-## Page 77
+## Source page 77 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 236             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 identifying and collecting the information from each potential
@@ -3323,13 +3322,13 @@ be disproportionately costly.
 syth, 2009 CanLII 66153 (ON SC).
 131.  R. v Mohan, [1994] 2 SCR 9, as quoted in Gould Estate v Edmonds Land-
 scape & Construction Services Ltd., 1998 CanLII 5136 (NSSC).
+```
 
 ---
 
-## Page 78
+## Source page 78 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           237
 
    In some jurisdictions, particularly where case management
@@ -3365,13 +3364,13 @@ the requested information.
        alleges that the criteria used to compare the bids were
       changed during the evaluation. The plaintiff asks for
       the electronic version of the selection criteria that,
+```
 
 ---
 
-## Page 79
+## Source page 79 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 238             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
       according to the municipal government’s RFP policy,
@@ -3408,13 +3407,13 @@ may require specific captures of the website with some sort of
 time stamp to validate when the version of the website existed.
 The website capture will inevitably not have all the functional-
 ity of the live website, which may present a problem depending
+```
 
 ---
 
-## Page 80
+## Source page 80 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           239
 
 on the issues in the case. Publicly available website archiving
@@ -3449,13 +3448,13 @@ to formulate a collection and production plan as part of the dis-
 covery planning process. Parties should consider whether a
 third-party vendor expert in collecting such nontraditional
 forms of data is required.
+```
 
 ---
 
-## Page 81
+## Source page 81 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 240             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    For further guidance on these issues, see The Sedona Canada
@@ -3494,13 +3493,13 @@ protect the organization’s data.
 covery of Social Media” (2021) 23 Sedona Conf J 79 (forthcoming 2022),
 online: The Sedona Conference <https://thesedonaconference.org/publica
 tion/Sedona_Canada_Commentary_on_Discovery_of_Social_Media>.
+```
 
 ---
 
-## Page 82
+## Source page 82 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           241
 
   Comment 5.d. Information Governance Policy
@@ -3536,13 +3535,13 @@ legations of fraud, conspiracy, misappropriation of funds, or
 unlawful disclosure of confidential information, the relevant
 ESI (which would likely include the metadata) may include rec-
 ords beyond the standard category of business records listed in
+```
 
 ---
 
-## Page 83
+## Source page 83 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 242             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 an Information Governance Policy. Thus, while an Information
@@ -3580,13 +3579,13 @@ party should not be required, absent agreement or a court order
 Second Edition” (2019) 20 Sedona Conf. J 95, online: The Sedona Conference
 <https://thesedonaconference.org/publication/Commentary_on_Informa
 tion_Governance>.
+```
 
 ---
 
-## Page 84
+## Source page 84 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           243
 
 based on demonstrated need and relevance, to search for or col-
@@ -3625,13 +3624,13 @@ the files requested. The Court did, however, order that the plaintiff search
 for relevant files that had been deleted but which were still readily retrieva-
 ble by using the computer’s operating system.
 135.  Holland v Marshall, 2008 BCCA 468.
+```
 
 ---
 
-## Page 85
+## Source page 85 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 244             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    In Patzer v. Hastings Entertainment Inc.,136 the plaintiff had de-
@@ -3670,13 +3669,13 @@ policy of keeping ballots for only 90 days, and thus the plaintiff committed
 no wrong vis-à-vis evidentiary requirements and the provision of docu-
 ments.
 138.  Araya, supra note 42.
+```
 
 ---
 
-## Page 86
+## Source page 86 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           245
 
 personal communications were requested from platforms in-
@@ -3714,13 +3713,13 @@ information for eDiscovery purposes. Searching within many of
 these stores to find relevant records is often impractical or pro-
 hibitively expensive. To remedy this situation, consideration
 should  be  given  to employing  a  variety  of  eDiscovery
+```
 
 ---
 
-## Page 87
+## Source page 87 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 246             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 methodologies and technologies. By targeting the identification,
@@ -3756,13 +3755,13 @@ and well-managed processes, will achieve all three of “faster,
 better, cheaper.” In many situations, they can expect to spend
 less time and money than in the recent past, while arriving at
 production sets that contain a higher proportion of relevant
+```
 
 ---
 
-## Page 88
+## Source page 88 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           247
 
 documents than existed in the initial population (higher “re-
@@ -3801,13 +3800,13 @@ fra. For a comprehensive glossary of technology-related terms see Maura R.
 Grossman and Gordon V. Cormack, “The Grossman-Cormack Glossary of
 Technology-Assisted Review” (2013) 7 Fed Cts L Rev 1, online <https://www.
 fclr.org/fclr/articles/html/2010/grossman.pdf>.
+```
 
 ---
 
-## Page 89
+## Source page 89 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 248             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 search terms, conceptual search), and the use and application of
@@ -3843,13 +3842,13 @@ maximize the preservation of data.
 out of email platforms. Similarly, messaging applications like
 WhatsApp offer the same capabilities. In many cases, this type
 of collection will be sufficient. It is also cost-effective.
+```
 
 ---
 
-## Page 90
+## Source page 90 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           249
 
   Comment 7.d. Techniques to Reduce Volume
@@ -3887,13 +3886,13 @@ duplicates or near-duplicates in bulk can significantly increase
 
 140.  For a discussion of Information Governance, see supra Comment 3.b
 and Comment 5.d.
+```
 
 ---
 
-## Page 91
+## Source page 91 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 250             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 accuracy and efficiency and reduce the cost of the review pro-
@@ -3928,13 +3927,13 @@ the following:
             particular  search  and  information-retrieval
           methods, tools, and protocols, including key-
           words,  concept  search,  technology-assisted
+```
 
 ---
 
-## Page 92
+## Source page 92 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           251
 
            review, and other search parameters often result
@@ -3970,13 +3969,13 @@ the data can quickly be obtained.
       the data is subject to review. This information allows
       counsel to refine its initial budget prepared in answer
        to the client’s questions.
+```
 
 ---
 
-## Page 93
+## Source page 93 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 252             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    Collecting information about the data and understanding
@@ -4016,13 +4015,13 @@ gies appropriate for a particular matter. Most de-duplication processes will
 permit a producing party to maintain a record of the custodians or data
 sources from which duplicate copies were eliminated. It is a best practice to
 maintain such records.
+```
 
 ---
 
-## Page 94
+## Source page 94 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           253
 
 duplicate copies. Depending on the case, de-duplication can
@@ -4059,13 +4058,13 @@ covery process. For example, in LTS Infrastructure v. Rohl et al,142
 
 
 142.  LTS Infrastructure v Rohl et al, 2019 NWTSC 10 [LTS Infrastructure].
+```
 
 ---
 
-## Page 95
+## Source page 95 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 254             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 a specialized geo-mapping tool and expertise were required to
@@ -4100,13 +4099,13 @@ and increase the quality and accuracy of the review.
      were only checked for the differences between them,
        eliminating the need to review almost 1,100 pages of
        duplicate content.
+```
 
 ---
 
-## Page 96
+## Source page 96 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           255
 
    Near-duplicate technology has many different configura-
@@ -4142,13 +4141,13 @@ guage is not available, or only a rough understanding of the
 document’s contents is required, language-translation technol-
 ogy can translate documents from one language to another
 within a matter of seconds or minutes, depending on the length
+```
 
 ---
 
-## Page 97
+## Source page 97 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 256             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 of the document. These machine translations are not usually ac-
@@ -4185,13 +4184,13 @@ of the records.
         2.   Exact or precise keyword search may help target
              specific information using a particular term or
            enclosing a phrase in quotes.
+```
 
 ---
 
-## Page 98
+## Source page 98 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           257
 
         3.   Boolean143 and proximity operators in keyword
@@ -4227,13 +4226,13 @@ of the records.
 “or,” and “not” to include or exclude terms from a search, and thus produce
 broader or narrower search results. See “Sedona Conference Glossary,” supra
 note 1 at 276.
+```
 
 ---
 
-## Page 99
+## Source page 99 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 258             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
         6.    If a document has multiple fields that contain
@@ -4270,13 +4269,13 @@ ulations.
 
    Even after the volume of a party’s ESI has been reduced by
 the use of various electronic filtering/culling processes, there
+```
 
 ---
 
-## Page 100
+## Source page 100 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           259
 
 will still often be an overwhelming volume of ESI that must be
@@ -4315,13 +4314,13 @@ Development  in  Information  Retrieval,  online  <https://dl.acm.org/doi/
 “Technology-Assisted Review in E-Discovery Can Be More Effective and
 More Efficient Than Exhaustive Manual Review” (2011) 17:3 Rich JL & Tech
 1.
+```
 
 ---
 
-## Page 101
+## Source page 101 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 260             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 “seed set”) may be selected through random sampling, or the
@@ -4359,13 +4358,13 @@ ficiency of a document review project but also its accuracy, and
 145.  Rio Tinto PLC v Vale S.A., 306 F.R.D. 125 (2015) (collecting cases); see
 also The Sedona Conference, “TAR Case Law Primer” (2016) 18 Sedona Conf
 J 1.
+```
 
 ---
 
-## Page 102
+## Source page 102 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           261
 
 at the same time reduce the overall cost. They can also assist in
@@ -4403,13 +4402,13 @@ portant part of the process.
 146.  Air Canada v West Jet, 2006 CanLII 14966 (ON SC) [Air Canada].
 147.  Verge, supra note 125, as a caution with respect to the importance of
 validating a process.
+```
 
 ---
 
-## Page 103
+## Source page 103 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 262             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
      random selection, or by using common sense, in-
@@ -4447,13 +4446,13 @@ cost shifting in an analogous situation.
 148.  McPeek v Ashcroft, 212 F.R.D. 33, 37 (D.D.C. 2003).
 149.  Consorcio Minero Horizonte S.A. et al v Klohn-Crippen Consultants Limited
 et al, 2005 BCSC 500 (CanLII).
+```
 
 ---
 
-## Page 104
+## Source page 104 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           263
 
    There are two statistical measurements that are typically
@@ -4489,13 +4488,13 @@ used to measure the results of an information retrieval effort.
        •  A higher precision helps avoid reviewing too
         many irrelevant records and therefore reduces
              cost.
+```
 
 ---
 
-## Page 105
+## Source page 105 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 264             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    Accordingly, the goal of any search-and-review effort is to
@@ -4535,13 +4534,13 @@ mat when it is available.”
 and had insufficient access to computers, the Crown was ordered to disclose
 in paper form. See R v Cheung, 2000 ABPC 86 (CanLII) at para 99: “[W]hile
 electronic or soft copy disclosure may now in the 21st Century be considered
+```
 
 ---
 
-## Page 106
+## Source page 106 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           265
 
 electronic formats include original file formats (such as Mi-
@@ -4579,13 +4578,13 @@ accused.”
 for exchanging raster graphic (bitmap) images between application pro-
 grams. A TIFF file can be identified as a file with a “.tiff” or “.tif” filename
 suffix.
+```
 
 ---
 
-## Page 107
+## Source page 107 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 266             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
           documents produced in a searchable electronic
@@ -4625,13 +4624,13 @@ email for production was estimated at $50,000, “At the very least there
 should be consideration given to electronic production of documents that are
 required and perhaps the use of computer experts to identify what exists and
 what is truly relevant to the issues that are actually in dispute.”
+```
 
 ---
 
-## Page 108
+## Source page 108 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           267
 
        •   Producing documents in electronic format is bet-
@@ -4670,13 +4669,13 @@ populated  in  the  “Properties”  tab  of a  Microsoft  Office
 155.  Kaymar, supra note 105: The Master observed that a well-crafted dis-
 covery plan that contains dispute resolution mechanisms can avoid motions
 practice, including on issues such as the form of production.
+```
 
 ---
 
-## Page 109
+## Source page 109 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 268             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 document. In addition, many kinds of electronic files contain in-
@@ -4715,13 +4714,13 @@ by not holding parties to their agreement, discovery plans are just that, they
 are a plan and there is an old maxim that it is a bad plan that admits of no
 modification” (para 130). The Court ordered copies of the already produced
 documents, if readily available, to be produced again in Excel format.
+```
 
 ---
 
-## Page 110
+## Source page 110 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           269
 
      It is customary and acceptable practice to convert documents
@@ -4759,13 +4758,13 @@ sure.
 157.  City of Ottawa v Suncor Energy Inc., 2019 ONSC 1340, [Suncor] at paras
 36–41.
 158.  Bard v Canadian Natural Resources, 2016 ABQB 267.
+```
 
 ---
 
-## Page 111
+## Source page 111 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 270             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
     If the relevant documents contain foreign language, the par-
@@ -4804,13 +4803,13 @@ come increasingly common.
 161. USB devices such as flash drives can be plugged into a Universal Serial
 Bus port on a computer as a means of transferring or extracting data. See
 “Sedona Conference Glossary,” supra note 1 at 385.
+```
 
 ---
 
-## Page 112
+## Source page 112 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           271
 
 given as to how that data is managed. In Saskatoon Co-operative
@@ -4849,13 +4848,13 @@ only method  of  providing  organization  to  a  hard-copy
 disclosing documents (individual/corporation) in Nova Scotia. In all other
 provinces that have this requirement, it is known as either an affidavit of
 documents or list of documents.
+```
 
 ---
 
-## Page 113
+## Source page 113 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 272             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 collection. This practice remains today, although as noted be-
@@ -4893,13 +4892,13 @@ and the ways in which they can be searched and sorted.
 
 
 164.  Canadian Imperial Bank of Commerce v R., 2015 TCC 280 at paras 232–43.
+```
 
 ---
 
-## Page 114
+## Source page 114 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           273
 
    Document lists often are part of an affidavit that must be
@@ -4938,13 +4937,13 @@ ing the Canadian approach to these issues.
 mation is captured from documents; see “Sedona Conference Glossary,” su-
 pra note 1 at 325.
 166.  Tk’emlups te Secwepemc First Nation v Canada, 2020 FC 399 (CanLII).
+```
 
 ---
 
-## Page 115
+## Source page 115 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 274             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
             better manage and understand large document
@@ -4982,13 +4981,13 @@ pra note 1 at 325.
 
 167.   Seifert v Finkle Electric Ltd., 2020 ONSC 394 (CanLII).
 168.  Cameco Corp. v Canada, 2014 TCC 45 (CanLII).
+```
 
 ---
 
-## Page 116
+## Source page 116 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           275
 
        •    In LTS Infrastructure v. Rohl et al,169 the parties
@@ -5026,13 +5025,13 @@ pra note 1 at 325.
 2017 ONSC 559 (CanLII).
 171.  Wilson, supra note 95.
 172.  Logan, supra note 111.
+```
 
 ---
 
-## Page 117
+## Source page 117 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 276             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
             for the defendants did offer that feature. The
@@ -5070,13 +5069,13 @@ pra note 1 at 325.
 
 173.  Jorgensen v San Jose Mines et al, 2004 BCSC 1653 (CanLII).
 174.  Gamble v MGI Securities Inc., 2011 ONSC 2705 [Gamble].
+```
 
 ---
 
-## Page 118
+## Source page 118 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           277
 
            resources of the two parties—the plaintiff being
@@ -5113,13 +5112,13 @@ closure of any significant part of the matter or communication,
 or fails to take reasonable precautions against inadvertent dis-
 closure. Due to the ever-increasing volume of ESI that is poten-
 tially relevant, there is an increased risk of the inadvertent
+```
 
 ---
 
-## Page 119
+## Source page 119 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 278             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 disclosure of privileged information. Notably, the privilege re-
@@ -5160,13 +5159,13 @@ after the litigation had concluded and the records were no longer subject to
 litigation privilege. The Court held that in this case, where there were already
 significant delays, it would be unfair to the opposing party to allow the fur-
 ther review.
+```
 
 ---
 
-## Page 120
+## Source page 120 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           279
 
 may be lost through inadvertent disclosure based on considera-
@@ -5204,13 +5203,13 @@ promptly notify the sender. online: <https://flsc.ca/wp-content/uploads/
 Societies in Canadian jurisdictions. See Aviaco International Leasing Inc. v Boe-
 ing Canada Inc., 2000 CanLII 22777 (ON SC) at para 10-13.
 180.  L’Abbé, supra note 23 at para 98.
+```
 
 ---
 
-## Page 121
+## Source page 121 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 280             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
   Comment 9.a.ii. Preventative Measures
@@ -5249,13 +5248,13 @@ of technologically based search tools may be more efficient and
 quest for an order protecting against the waiver of privilege where a “quick
 peek” type of production was being proposed. But see also L’Abbé, supra note
 23.
+```
 
 ---
 
-## Page 122
+## Source page 122 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           281
 
 more effective than manual review.182 It is therefore recom-
@@ -5295,13 +5294,13 @@ Autosurvey Inc. v Prevost, 2005 CanLII 36255 (ON SC); Celanese Canada, supra
 note 78; Nielsen v Nielsen, 2017 BCSC 269 (CanLII); Tiger Calcium Services Inc.
 v Sazwan, 2019 ABQB 500 (CanLII); 888 Fort Street Holdings Ltd. v Ross, 2017
 BCSC 579 (CanLII).
+```
 
 ---
 
-## Page 123
+## Source page 123 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 282             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
   Comment 9.a.iv. Use of Court-Appointed Experts
@@ -5341,13 +5340,13 @@ ties.  These  agreements   are   often   called  “clawback”
 (ON SC).
 185.  Celanese Canada, supra note 78; Solicitor-Client Privilege of Things Seized
 (Re), 2019 BCSC 91 (CanLII).
+```
 
 ---
 
-## Page 124
+## Source page 124 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           283
 
 agreements.186 Court approval of the agreement should be con-
@@ -5385,13 +5384,13 @@ burg LLC, 216 FRD 280, 290 (SDNY 2003) (WL).
 187.  Nova Chemicals (Canada) Ltd. v Ceda-Reactor Ltd., 2014 ONSC 3995 (Can-
 LII); Township of Neshannock v Kirila Contractors, Inc., 181 A.3d 467.
 188.  Hopson v Mayor of Baltimore, 232 FRD 228 (D Md. 2005).
+```
 
 ---
 
-## Page 125
+## Source page 125 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 284             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 documents were recklessly produced, or if reasonable good-
@@ -5430,13 +5429,13 @@ the appeal from this decision was dismissed by all but one judge
 LII) [Sierra Club].
 191.  Sierra Club of Canada v Canada (Minister of Finance), 1999 CarswellNat
 2187 (FCTD).
+```
 
 ---
 
-## Page 126
+## Source page 126 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           285
 
 of the Federal Court of Appeal.192 On further appeal to the Su-
@@ -5473,13 +5472,13 @@ disclose information that cannot otherwise be obtained and that
 192.  Sierra Club of Canada v Canada (Minister of Finance), 2000 CarswellNat
 3271 (FCA).
 193.  Sierra Club, supra note 190.
+```
 
 ---
 
-## Page 127
+## Source page 127 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 286             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 a claimant may need before commencing a lawsuit. This is a
@@ -5517,13 +5516,13 @@ properly  identified.  If  necessary,  parties  can  obtain  an
 4385 (CanLII).
 195.  Guest Tek Interactive Entertainment Ltd. v Nomadix Inc., 2018 FC 818
 (CanLII).
+```
 
 ---
 
-## Page 128
+## Source page 128 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           287
 
 appropriate court order or incorporate terms into a discovery
@@ -5558,13 +5557,13 @@ form functions such as:
             individual.
    Regardless of the tools or methodology used to apply redac-
 tions, additional quality control steps are generally necessary to
+```
 
 ---
 
-## Page 129
+## Source page 129 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 288             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 ensure that the protection of personal, confidential, or privi-
@@ -5606,13 +5605,13 @@ Act respecting the protection of personal information in the private sector, LRQ
 39.1.
 197.  Personal or private information is generally defined as information
 about an identified or identifiable individual.
+```
 
 ---
 
-## Page 130
+## Source page 130 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           289
 
 sector privacy legislation does not apply to personal infor-
@@ -5650,13 +5649,13 @@ Mutual Automobile Insurance v Privacy Commissioner of Canada, 2010 FC 736 at
 paras 98–100, 106–07 (CanLII); Hatfield v Intact Insurance, 2014 NSSC 232 at
 para 27 (CanLII). In contrast, see PIPEDA Case Summary No 2011-003, Re,
 (March 25, 2011) 2011 CarswellNat 6886.
+```
 
 ---
 
-## Page 131
+## Source page 131 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 290             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 proportionality considerations. As a general matter, more strin-
@@ -5695,13 +5694,13 @@ been disclosed by the Plaintiff.
 201.  Generally, the deemed undertaking rule prohibits parties from disclos-
 ing evidence and information obtained during the discovery process outside
 the confines of the litigation.
+```
 
 ---
 
-## Page 132
+## Source page 132 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           291
 
 obtained in the discovery process, and it specifically does not
@@ -5739,13 +5738,13 @@ an international privacy regime that could affect the disclosure
 203.  “Sedona Canada Commentary on Privacy and Information Security,”
 supra note 69.
 204.  GDPR, supra note 72.
+```
 
 ---
 
-## Page 133
+## Source page 133 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 292             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 of documents in Canadian litigation. Counsel should ensure to
@@ -5785,13 +5784,13 @@ Ross, 2013 ONSC 5627 (CanLII), and Conrod v Caverley, 2014 NSSC 35 (Can-
 LII).
 208.  Bishop v Minichiello, 2009 BCSC 358 (CanLII), leave to appeal for further
 production dismissed Bishop v Minichiello, 2009 BCCA 555 (CanLII).
+```
 
 ---
 
-## Page 134
+## Source page 134 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           293
 
 The plaintiff’s computer was used by all members of his family.
@@ -5829,13 +5828,13 @@ stripped away when  they  are  critical  of  public  figures.
 210.  Ibid at para 75, citing Dosanjh, supra note 200.
 211.  Jones v IF Propco, 2018 ONSC 23 [Jones].
 212.  Olsen v Facebook, 2016 NSSC 155.
+```
 
 ---
 
-## Page 135
+## Source page 135 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 294             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 Ultimately, the Court found the nature and number of postings
@@ -5874,13 +5873,13 @@ duce ephemeral messages when such messages are or may be
 
 213.  International Union of Elevator Constructors, Local 50 v Otis Canada Inc,
 2013 CanLII 3574 (ON LRB) [Elevator Constructors Union].
+```
 
 ---
 
-## Page 136
+## Source page 136 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           295
 
 relevant to litigation. In Uber v. Waymo,214 Waymo was permit-
@@ -5918,13 +5917,13 @@ Jun. 8, 2017).
 216.  Everyone has the right to be secure against unreasonable search or sei-
 zure. Section 8, Canadian Charter of Rights and Freedoms. R v Cole, 2012 SCC 53
 (CanLII) [Cole].
+```
 
 ---
 
-## Page 137
+## Source page 137 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 296             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
   Comment 9.c.iii. Employee Privacy on Employer-Issued
@@ -5963,13 +5962,13 @@ work computer.220
 219.  Greenhalgh v Verwey, 2018 ONSC 3535 (CanLII).
 220.  Canadian Broadcasting Corporation v Canadian Media Guild, 2021 CanLII
 761 (CA LA).
+```
 
 ---
 
-## Page 138
+## Source page 138 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           297
 
    In contrast to the above are the rights of the employer with
@@ -6008,13 +6007,13 @@ case, the accused in a criminal proceeding had a reasonable
 
 
 221.  Marakah, supra note 215; Jones, supra note 211.
+```
 
 ---
 
-## Page 139
+## Source page 139 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 298             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 expectation of privacy in text messages recovered from the
@@ -6053,13 +6052,13 @@ tary provides six guiding principles for legal service providers
 222.  D. P. v Wagg, 2004 CanLII 39048 (ON CA) [Wagg].
 223.  “Sedona Canada Commentary on Privacy and Information Security,”
 supra note 69.
+```
 
 ---
 
-## Page 140
+## Source page 140 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           299
 
 to consider in order to protect personal and confidential infor-
@@ -6096,13 +6095,13 @@ In addition to ensuring technological security, access should be
 224.  Two-factor identification requires a user to provide two different se-
 curity components to access information, such as a password and USB stick
 with a secret token, or a card and a personal identification number.
+```
 
 ---
 
-## Page 141
+## Source page 141 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 300             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 restricted to those with a “need to know,” and both physical
@@ -6140,13 +6139,13 @@ bec225 differs from discovery processes in the common law
 
 
 225.  See Québec Code of Civil Procedure.
+```
 
 ---
 
-## Page 142
+## Source page 142 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           301
 
 provinces. For example, in Ontario,226 “relevant” documents
@@ -6184,13 +6183,13 @@ Europe.
 Discovery Guidelines).
 231.  Court of Queen’s Bench of Manitoba, Guidelines Regarding Discovery
 of Electronic Documents.
+```
 
 ---
 
-## Page 143
+## Source page 143 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 302             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
    Accordingly, when there are related proceedings, counsel
@@ -6227,13 +6226,13 @@ tion matter:
             fusals on discovery can often be very different.
         2.   Scope of Discovery. The scope of what is dis-
            coverable and the obligations to produce can
+```
 
 ---
 
-## Page 144
+## Source page 144 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           303
 
           vary greatly between jurisdictions, including
@@ -6268,13 +6267,13 @@ tion matter:
            garding subsequent use  of information  dis-
            closed in the course of the discovery process.
           Orders  in  the  foreign  jurisdiction may  be
+```
 
 ---
 
-## Page 145
+## Source page 145 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 304             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
            required to protect the deemed undertaking in
@@ -6310,13 +6309,13 @@ tion matter:
           pean citizen.
           There are other jurisdictions that prohibit the
             transfer outside of their borders of certain types
+```
 
 ---
 
-## Page 146
+## Source page 146 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           305
 
             of information, sometimes referred to as “data
@@ -6354,13 +6353,13 @@ tion matter:
 (leave to appeal to SCC denied).
 233.  Ambac Assurance Corp. v Countrywide Home Loans, Op. No. 80, 57 N.E.
 3d 30 (NY 2016).
+```
 
 ---
 
-## Page 147
+## Source page 147 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 306             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
             rules so as not to inadvertently waive privilege
@@ -6398,13 +6397,13 @@ cross-border evidence in Canada and the United States.234
 234.  The Sedona Conference, “The Sedona Canada Commentary on Enforc-
 ing Letters Rogatory Issued by an American Court in Canada: Best Practices
 & Key Points to Consider” (June 2011 public comment version), online: The
+```
 
 ---
 
-## Page 148
+## Source page 148 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           307
 
    The Sedona Conference International Overview  of Discovery,
@@ -6443,13 +6442,13 @@ _American_Court_in_Canada>.
 Privacy and Disclosure Requirements” (2009), online: The Sedona Confer-
 ence <https://thesedonaconference.org/publication/International_Overview
 _of_Discovery_Data_Privacy_and_Disclosure_Requirements>.
+```
 
 ---
 
-## Page 149
+## Source page 149 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 308             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 regulator that are protected by privilege in favour of an individ-
@@ -6488,13 +6487,13 @@ rights. See also the related decisions College of Physicians and Surgeons of On-
 tario v Peel Regional Police, 2009 CanLII 55315 (ON SCDC) and Kelly v Ontario,
 2014 ONSC 3824 (CanLII).
 237.  Criminal Code RSC, 1985, c C-46.
+```
 
 ---
 
-## Page 150
+## Source page 150 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           309
 
 investigation, prior to use or disclosure in any other proceeding,
@@ -6534,13 +6533,13 @@ dence.
 Securities Act, RSBC, c 418, s 148 give the respective Commissions the ability
 to limit and place restrictions on the subsequent disclosure or use of the
 seized evidence; Cole, supra note 216.
+```
 
 ---
 
-## Page 151
+## Source page 151 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 310             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 opportunity to raise public interest concerns that may militate
@@ -6579,13 +6578,13 @@ RSO 1990 c E.23.
 ada Inc., 2011 ONSC 617 (CanLII); and Treat America Limited v Nestlé Canada
 Inc., 2011 ONCA 560 (CanLII).
 246. ADRIC Arbitration Rules.
+```
 
 ---
 
-## Page 152
+## Source page 152 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           311
 
 similar, framework can be found in Article 3 of the International
@@ -6623,13 +6622,13 @@ May 2010), online: International Bar Association.
 249.  Richard D. Hill, “The New Reality of Electronic Document Production
 in International Arbitration: A Catalyst for Convergence?,” Electronic Disclo-
 sure in International Arbitration (2008) 25:1 Arb.
+```
 
 ---
 
-## Page 153
+## Source page 153 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 312             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 client has a good handle on the case, in particular as to which
@@ -6666,13 +6665,13 @@ treatment of ESI.
    Given the continuing changes in information technology, the
 volatility and rapid obsolescence of certain forms of ESI, and the
 burdens and complications that will inevitably arise when
+```
 
 ---
 
-## Page 154
+## Source page 154 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           313
 
 dealing with growing volumes of ESI, parties may fail to fully
@@ -6711,13 +6710,13 @@ at paras 9, 20–34.
 196 at paras 15–16 (CanLII), aff’d 2004 NSCA 58 at para 9 (CanLII); Kacperski
 v Orozco, 2005 ABCA 179 at paras 4–9 (CanLII), but see Logan, supra note 111
 at paras 41–42.
+```
 
 ---
 
-## Page 155
+## Source page 155 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 314             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 on the grounds that a separate cause of action for spoliation did
@@ -6756,13 +6755,13 @@ para 22.
 257.  British Columbia Law Institute, Report on Spoliation of Evidence, BCLI
 Report No. 34 (November 2014), pp 36–46, online: <http://www.bcli.org/
 sites/default/files/Spoliation_of_Evidence_Rep.pdf>.
+```
 
 ---
 
-## Page 156
+## Source page 156 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           315
 
 permits a court to draw a negative inference against a party that
@@ -6800,13 +6799,13 @@ evidence of tampering.”
 260.  See also Stilwell v World Kitchen Inc., 2013 ONSC 3354 (CanLII) at para
 55 [Stilwell]; Blais v Toronto Area Transit Operating Authority, 2011 ONSC 1880
 (CanLII) [Blais] at para 72.
+```
 
 ---
 
-## Page 157
+## Source page 157 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 316             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
        •   The courts have not yet found that the inten-
@@ -6843,13 +6842,13 @@ four elements to be established on a balance of probabilities:
 
 261.  Nova Growth Corp. et al v Andrzej Roman Kepinski et al, 2014 ONSC 2763
 (CanLII).
+```
 
 ---
 
-## Page 158
+## Source page 158 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           317
 
         4.     It must be reasonable to infer that the evidence
@@ -6888,13 +6887,13 @@ Abuse of Process. Rule 88 lists various remedies for an abuse of process. Such
 remedies include an order for dismissal or judgment, an order to indemnify
 the other party for losses resulting from the abuse, and injunctive relief.
 264.  McDougall, supra note 58.
+```
 
 ---
 
-## Page 159
+## Source page 159 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 318             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 intentional destruction of evidence265—from negligent/reckless de-
@@ -6933,13 +6932,13 @@ as “knowledge that the evidence would be required for litigation purposes”).
 tions for spoliation; however, U.S. jurisprudence should be considered only
 persuasive, given the significant differences in rules of court including cost
 consequences for nondisclosure and spoliation.
+```
 
 ---
 
-## Page 160
+## Source page 160 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           319
 
 awarded, the facts show either intentional conduct or indicate
@@ -6976,13 +6975,13 @@ MBQB 90 (CanLII) [Brandon Heating].
 272.  Cheung, supra note 269 at para 31.
 273.  Jay v DHL, 2009 PECA 2 at para 73(a) (CanLII).
 274.  McDougall, supra note 58 at para 39.
+```
 
 ---
 
-## Page 161
+## Source page 161 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 320             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
         5.   Civil contempt (if destruction is done in breach
@@ -7019,13 +7018,13 @@ Turbo Air Ltd. et al v North 60 Petro Ltd. et al, 2003 YKSC 18 at para 84 (CanLI
 Dyk v Protec Automotive Repairs Ltd., 1997 CarswellBC 1872 (BCSC).
 282.  Ontario Rules of Civil Procedure, r 29.1.05; TELUS, supra note 117; Petra-
 sovic, supra note 104.
+```
 
 ---
 
-## Page 162
+## Source page 162 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           321
 
 Rules set out various default provisions which are to apply.283 In
@@ -7065,13 +7064,13 @@ require parties to take reasonable steps to preserve ESI that “should have
 been preserved.”
 286.  Leon v Toronto Transit Commission, 2014 ONSC 1600 (CanLII); Stilwell,
 supra note 260.
+```
 
 ---
 
-## Page 163
+## Source page 163 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 322             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 retention policies were relevant to the issues on the motion, and
@@ -7110,13 +7109,13 @@ ble.
 Johnson Controls Ltd., 2002 CanLII 14053 (ON SC).
 290.  Moezzam Saeed Alvi v YM Inc. (sales), 2003 CanLII 15159 (ON SC) at para
 48; Ontario v Johnson Controls Ltd., 2002 CanLII 14053 (ON SC) at paras 50–51.
+```
 
 ---
 
-## Page 164
+## Source page 164 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           323
 
 used by organizations and applied to the creation and storage
@@ -7156,13 +7155,13 @@ agement,  online: ISO; and ARMA  International’s Generally Accepted
 Recordkeeping Principles, online: ARMA.
 292.  Zelenski v Zelenski, 2004 MBQB 256 at para 19 (CanLII), aff’d Zelenski v
 Jamz, 2005 MBCA 54 (CanLII).
+```
 
 ---
 
-## Page 165
+## Source page 165 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 324             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 abusive acts; (2) whether the abusive acts flow from neglect or
@@ -7202,13 +7201,13 @@ c_evidence_project.aspx>. The Practice Direction provides that the reasona-
 ble costs of complying with the Practice Direction, “including the expenses
 of retaining or utilizing necessary external or in-house technical consult-
 ants,” may be claimed as costs under the Rules of Court. See also Doucet v
+```
 
 ---
 
-## Page 166
+## Source page 166 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           325
 
    In Canada, a court is empowered to order that the costs of
@@ -7249,13 +7248,13 @@ shall be at the applicant’s cost and expense.”
 294.  Gamble, supra note 174.
 295.  CSV: Comma Separated Value. See “Sedona Conference Glossary,” su-
 pra note 1 at 281.
+```
 
 ---
 
-## Page 167
+## Source page 167 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 326             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 in GRI Simulations Inc. v. Oceaneering International Inc.,296 the
@@ -7292,13 +7291,13 @@ following (nonexhaustive) list of factors:
 
 296.  GRI Simulations Inc. v Oceaneering International Inc., 2010 NLTD 85
 (CanLII). See also Veillette v Piazza Family Trust, 2012 ONSC 5414 (CanLII).
+```
 
 ---
 
-## Page 168
+## Source page 168 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           327
 
           clawback provisions that may limit the need to
@@ -7332,13 +7331,13 @@ in the various court rules across the country to be clarified so
 that internal discovery costs are regarded as a recoverable dis-
 bursement in appropriate cases. Disbursements made to a third
 party or billed to a client for electronic document management
+```
 
 ---
 
-## Page 169
+## Source page 169 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 328             THE SEDONA CONFERENCE JOURNAL             [Vol. 23
 
 should now be considered a standard disbursement.297 These
@@ -7376,13 +7375,13 @@ number of disorganized documents so as to inflict cost and
 298.  Koolatron v Synergex, 2017 ONSC 4245 (CanLII).
 299.  LTS Infrastructure, supra note 142.
 300.  Manchanda v Thethi, 2016 ONSC 3776 (CanLII).
+```
 
 ---
 
-## Page 170
+## Source page 170 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 2022]        SEDONA CANADA PRINCIPLES, THIRD EDITION           329
 
 confusion for the receiving party. Apart from imposing a signif-
@@ -7418,3 +7417,4 @@ have been significantly reduced.”
 
 301.  Live Nation, supra note 189.
 302.  Cass v 1410088 Ontario Inc., 2018 ONSC 6959 (CanLII).
+```

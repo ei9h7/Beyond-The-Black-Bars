@@ -7,10 +7,9 @@
 
 ---
 
-## Page 1
+## Source page 1 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 Cognitive Science 37 (2013) 61–102
 Copyright   2012 Cognitive Science Society, Inc. All rights reserved.
 ISSN: 0364-0213 print /1551-6709 online
@@ -61,13 +60,13 @@ article is restricted to the role of probabilistic Bayesian reasoning in legal p
 
    Correspondence should be addressed to Norman Fenton, School of Electronic Engineering and Computer
 Science, Queen Mary University of London, London E1 4NS, UK. E-mail: norman@eecs.qmul.ac.uk
+```
 
 ---
 
-## Page 2
+## Source page 2 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -121,13 +120,13 @@ plex     legal arguments.                    Hepler                             
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 3
+## Source page 3 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -181,13 +180,13 @@ Hahn,      Oaksford,              and colleagues                               (
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 4
+## Source page 4 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -243,13 +242,13 @@ all of the BN models described in the paper are freely available for inspection 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 5
+## Source page 5 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -303,13 +302,13 @@ the prior probability of the hypothesis.                                        
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 6
+## Source page 6 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -362,13 +361,13 @@ marginal probability for the defendant being guilty here is P(Guilty) = .01 and 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 7
+## Source page 7 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -419,13 +418,13 @@ avoid
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 8
+## Source page 8 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -480,13 +479,13 @@ gunpowder evidence that had led to the original conviction actually had a likeli
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 9
+## Source page 9 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -539,13 +538,13 @@ multiple         pieces of possibly                            linked evidence. 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 10
+## Source page 10 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -599,13 +598,13 @@ range of modeling tasks (see Fig. 3).
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 11
+## Source page 11 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -658,13 +657,13 @@ ments is the lack of principled guidelines for model construction. Although BNs 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 12
+## Source page 12 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -718,13 +717,13 @@ namely:
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 13
+## Source page 13 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -779,13 +778,13 @@ likely explanation for the result. Indeed, the probability of inaccurate evidenc
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 14
+## Source page 14 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -825,13 +824,13 @@ ning the model: Initial probabilities. (c) With evidence of blood match. (d) Blo
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 15
+## Source page 15 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -885,13 +884,13 @@ lems, including testimonial evidence from multiple sources and scientiﬁc hypot
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 16
+## Source page 16 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -938,13 +937,13 @@ bilities).
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 17
+## Source page 17 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -995,13 +994,13 @@ structuring.                                                                    
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 18
+## Source page 18 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -1054,13 +1053,13 @@ mally requires a motive (this covers the notions of ‘‘intention’’ and �
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 19
+## Source page 19 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -1107,13 +1106,13 @@ lawyers much clearer as follows:                                                
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 20
+## Source page 20 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -1158,13 +1157,13 @@ nity. However, they do not consider them as special idioms; instead, they treat 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 21
+## Source page 21 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -1209,13 +1208,13 @@ so far assumed that the pieces of evidence were independent (conditional on H). 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 22
+## Source page 22 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -1259,13 +1258,13 @@ result of E2.                                                                   
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 23
+## Source page 23 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -1308,13 +1307,13 @@ probability. A similar problem of treating dependent evidence as independent was
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 24
+## Source page 24 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -1360,13 +1359,13 @@ assumptions, and sources of inaccuracies. This is covered partly in Fenton and N
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 25
+## Source page 25 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -1420,13 +1419,13 @@ supports the defense hypothesis). The following are the most interesting points 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 26
+## Source page 26 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -1471,13 +1470,13 @@ Conﬂicting evidence (both CCTV and alibi).                                    
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 27
+## Source page 27 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -1532,13 +1531,13 @@ Fig. 18a.                                                                       
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 28
+## Source page 28 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -1586,13 +1585,13 @@ victim). (b) Explaining-away idiom with constraint node and its NPT.            
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 29
+## Source page 29 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -1645,13 +1644,13 @@ follows:                                                                        
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 30
+## Source page 30 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -1695,13 +1694,13 @@ evidence, although direct, might still be unreliable, and the unpacking of accur
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 31
+## Source page 31 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -1741,13 +1740,13 @@ weakened via the unreliability of its source.                                   
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 32
+## Source page 32 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -1801,13 +1800,13 @@ a number          of clariﬁcations                      and improvements      
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 33
+## Source page 33 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -1858,13 +1857,13 @@ to support H2 is that the blood matches French’s. The evidence to support the 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 34
+## Source page 34 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -1909,13 +1908,13 @@ dence as it is presented sequentially, starting with the prosecution evidence.  
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 35
+## Source page 35 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -1970,13 +1969,13 @@ point, Fig. 23 presents a sensitivity analysis, in the form of a Tornado chart, 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 36
+## Source page 36 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -2021,13 +2020,13 @@ analysis of legal cases.                                                        
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 37
+## Source page 37 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -2081,13 +2080,13 @@ ines the similarities                 and                        differences    
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 38
+## Source page 38 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -2141,13 +2140,13 @@ AgenaRisk. (2012). Agena Ltd, Available at: http://www.agenarisk.com. Accessed S
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 39
+## Source page 39 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -2207,13 +2206,13 @@ Fenton, N., Neil, M., & Lagnado, D., (2011). Modelling mutually exclusive causes
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 40
+## Source page 40 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -2273,13 +2272,13 @@ Keppens, J., & Zeleznikow, J. (2002). On the role of model-based reasoning in de
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```
 
 ---
 
-## Page 41
+## Source page 41 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                            2013,
                                                                                                                               1,
@@ -2339,13 +2338,13 @@ Steyvers, M., & Grifﬁths, T. L. (2008). Rational analysis as a link between hu
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                          Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                          License
+```
 
 ---
 
-## Page 42
+## Source page 42 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 15516709,
                                                                                                                                                                                                                                                                                                                       2013,
                                                                                                                             1,
@@ -2392,3 +2391,4 @@ Zukerman, I., & George, S. (2005). A probabilistic approach for argument interpr
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Creative
                                                                                                                                                                                                                                                                                                                                                                                                                                                   Commons
                                                                                                                                                                                                                                                                                                                                                                                                                                                   License
+```

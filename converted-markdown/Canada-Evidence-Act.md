@@ -7,10 +7,9 @@
 
 ---
 
-## Page 1
+## Source page 1 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 Français
 
 
@@ -146,3 +145,4 @@ Social media  • Mobile applications
 • About Canada.ca  • Terms and conditions
 •  Privacy
 Top of Page  
+```

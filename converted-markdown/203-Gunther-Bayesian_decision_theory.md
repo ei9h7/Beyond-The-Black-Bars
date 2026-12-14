@@ -7,10 +7,9 @@
 
 ---
 
-## Page 1
+## Source page 1 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 Quaestio facti. Revista Internacional sobre Razonamiento Probatorio
                                                             Quaestio facti. International Journal on Evidential Legal Reasoning
                                                                                           Sección: Conjeturas y refutaciones
@@ -60,13 +59,13 @@ SUMMARY: 1. INTRODUCTION.— 2. THE PRINCIPLE OF EXPECTED UTILITY MAXI­
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 2
+## Source page 2 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 182                                                    MARIO GÜNTHER
 
 
@@ -115,13 +114,13 @@ utilities or justice costs to the possible trial outcomes based on the substanti
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 3
+## Source page 3 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 BAYESIAN DECISION THEORY CAN GUIDE LEGAL FACTFINDING                        183
 
 sumption that a judge’s decision-making only aims at establishing retributive justice
@@ -171,13 +170,13 @@ finding not guilty:
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 4
+## Source page 4 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 184                                                    MARIO GÜNTHER
 
                     EU(FG) > EU(FI).  1       (1)
@@ -221,13 +220,13 @@ of ties, a judge should find not guilty.
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 5
+## Source page 5 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 BAYESIAN DECISION THEORY CAN GUIDE LEGAL FACTFINDING                        185
 
 severity of the wrong done. In sum, the fundamental idea of retributive justice is this:
@@ -275,13 +274,13 @@ decision-theoretic account in the next two subsections.
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 6
+## Source page 6 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 186                                                    MARIO GÜNTHER
 
 
@@ -329,13 +328,13 @@ notion of retributive justice.
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 7
+## Source page 7 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 BAYESIAN DECISION THEORY CAN GUIDE LEGAL FACTFINDING                        187
 
 the baseline justice cost for false findings required by (i). As utility functions are only
@@ -382,13 +381,13 @@ justice cost of false findings of guilt, but it is never lowered by the justice 
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 8
+## Source page 8 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 188                                                    MARIO GÜNTHER
 
 findings of not guilty because the latter cost remains constant for a given crime  4. It
@@ -437,13 +436,13 @@ decision-theoretic accounts of the standard of proof.
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 9
+## Source page 9 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 BAYESIAN DECISION THEORY CAN GUIDE LEGAL FACTFINDING                        189
 
   A 4-years imprisonment plus a fine of €27.500 gives us a severity factor of 4/3 +
@@ -492,13 +491,13 @@ is guilty in the absence of the evidence presented at trial.
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 10
+## Source page 10 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 190                                                    MARIO GÜNTHER
 
    The conditional probability is given by the ratio definition of conditional pro­
@@ -545,13 +544,13 @@ Bayesians use Jeffrey conditionalization—a generalization of conditionalizatio
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 11
+## Source page 11 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 BAYESIAN DECISION THEORY CAN GUIDE LEGAL FACTFINDING                        191
 
    Opponents of Bayesian accounts of legal factfinding justifiedly take the problem
@@ -596,13 +595,13 @@ ment that the prior credence of guilt must be much smaller than 1/2 (p. 296). My
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 12
+## Source page 12 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 192                                                    MARIO GÜNTHER
 
 presumed prior is determined by how high the credence threshold for a finding of
@@ -648,13 +647,13 @@ presumption of innocence.
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 13
+## Source page 13 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 BAYESIAN DECISION THEORY CAN GUIDE LEGAL FACTFINDING                        193
 
 threshold for finding guilty to the squared prior credence of guilt. For illustration,
@@ -698,13 +697,13 @@ criminal trial.
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 14
+## Source page 14 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 194                                                    MARIO GÜNTHER
 
     I have left several issues for future work. Among them are to explicitly show that
@@ -749,13 +748,13 @@ tain
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 15
+## Source page 15 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 BAYESIAN DECISION THEORY CAN GUIDE LEGAL FACTFINDING                        195
 
 
@@ -807,13 +806,13 @@ ET) = 1 − P0(H1 | ET). Only if so:
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 16
+## Source page 16 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 196                                                    MARIO GÜNTHER
 
                         P0(H1 | ET) = x · (1 − P0(H1 | ET)).
@@ -847,13 +846,13 @@ Colyvan, M., Regan, H. M., & Ferson, S. (2001). Is it a crime to belong to a ref
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 17
+## Source page 17 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 BAYESIAN DECISION THEORY CAN GUIDE LEGAL FACTFINDING                        197
 
 
@@ -912,13 +911,13 @@ Nance, D. A. (2016). The burdens of proof: Discriminatory power, weight of evide
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```
 
 ---
 
-## Page 18
+## Source page 18 (extraction: Text layer)
 
-> Extraction: Text layer
-
+```text
 198                                                    MARIO GÜNTHER
 
 
@@ -945,3 +944,4 @@ von Neumann, J., & Morgenstern, O. (1944). Theory of games and economic behavior
 
        Quaestio facti. Revista Internacional sobre Razonamiento Probatorio / International Journal on Evidential Legal Reasoning 
                              Año 2026   11   pp. 181-198  DOI: 10.33115/udg_bib/qf.i11.23280
+```

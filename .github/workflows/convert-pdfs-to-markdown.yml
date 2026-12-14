@@ -1,0 +1,149 @@
+name: Convert source PDFs to searchable Markdown
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '*.pdf'
+      - '**/*.pdf'
+      - '.github/workflows/convert-pdfs-to-markdown.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pdf-markdown-conversion
+  cancel-in-progress: false
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install PDF extraction and OCR dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr
+          python -m pip install --upgrade pip
+          python -m pip install pymupdf
+
+      - name: Convert PDFs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          import pymupdf
+
+          output_dir = Path("converted-markdown")
+          output_dir.mkdir(exist_ok=True)
+          pdfs = sorted(Path(".").glob("*.pdf"))
+          if not pdfs:
+              raise SystemExit("No PDF files found in the repository root.")
+
+          report = [
+              "# PDF conversion index",
+              "",
+              "Generated from the original PDFs in the repository root.",
+              "Each converted page retains its original page number. Pages marked **OCR**",
+              "were image-recognized; OCR text should be checked against the source PDF.",
+              "",
+              "| Source PDF | Pages | OCR pages | Markdown |",
+              "|---|---:|---:|---|",
+          ]
+
+          for pdf_path in pdfs:
+              doc = pymupdf.open(pdf_path)
+              page_sections = []
+              ocr_pages = []
+              warnings = []
+
+              for page_number, page in enumerate(doc, start=1):
+                  text = page.get_text("text", sort=True).strip()
+                  method = "Text layer"
+
+                  # Use OCR only where the page has little or no extractable text.
+                  if len(re.sub(r"\\s+", "", text)) < 60:
+                      try:
+                          text_page = page.get_textpage_ocr(
+                              language="eng", dpi=300, full=True
+                          )
+                          ocr_text = page.get_text(
+                              "text", textpage=text_page, sort=True
+                          ).strip()
+                          if ocr_text:
+                              text = ocr_text
+                              method = "OCR"
+                              ocr_pages.append(page_number)
+                      except Exception as exc:
+                          warnings.append(
+                              f"Page {page_number}: OCR unavailable or failed ({exc})"
+                          )
+
+                  if not text:
+                      text = "_No text could be extracted from this page._"
+
+                  page_sections.append(
+                      f"## Page {page_number}\n\n"
+                      f"> Extraction: {method}\n\n{text}"
+                  )
+
+              safe_stem = re.sub(r"[^A-Za-z0-9._-]+", "-", pdf_path.stem).strip("-")
+              output_path = output_dir / f"{safe_stem}.md"
+              content = [
+                  f"# {pdf_path.name}",
+                  "",
+                  f"- **Source file:** `{pdf_path.name}`",
+                  f"- **Page count:** {len(doc)}",
+                  f"- **Pages OCR-processed:** {len(ocr_pages)}",
+                  "- **Use note:** This is a text extraction for search and review, not a substitute for the original PDF.",
+                  "",
+                  "---",
+                  "",
+                  "\n\n---\n\n".join(page_sections),
+                  "",
+              ]
+              if warnings:
+                  content.extend([
+                      "## Extraction warnings",
+                      "",
+                      *[f"- {warning}" for warning in warnings],
+                      "",
+                  ])
+
+              output_path.write_text("\n".join(content), encoding="utf-8")
+              report.append(
+                  f"| {pdf_path.name} | {len(doc)} | {len(ocr_pages)} | "
+                  f"[{output_path.name}]({output_path.name}) |"
+              )
+              print(
+                  f"{pdf_path.name}: {len(doc)} pages; "
+                  f"{len(ocr_pages)} OCR pages; wrote {output_path}"
+              )
+              doc.close()
+
+          (output_dir / "README.md").write_text(
+              "\n".join(report) + "\n", encoding="utf-8"
+          )
+          PY
+
+      - name: Commit converted Markdown
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add converted-markdown/
+          if git diff --cached --quiet; then
+            echo "No converted Markdown changes to commit."
+          else
+            git commit -m "Convert source PDFs to searchable Markdown"
+            git push
+          fi

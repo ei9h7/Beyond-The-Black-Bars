@@ -1,0 +1,106 @@
+name: Convert web archives to searchable Markdown
+
+on:
+  push:
+    paths:
+      - "*.webarchive"
+      - ".github/workflows/convert-webarchives.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Extract web archive contents
+        run: |
+          python - <<'PY'
+          import html
+          import plistlib
+          import re
+          from html.parser import HTMLParser
+          from pathlib import Path
+
+          class VisibleText(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.parts = []
+                  self.skip = 0
+              def handle_starttag(self, tag, attrs):
+                  if tag in ("script", "style", "noscript", "svg"):
+                      self.skip += 1
+                  elif tag in ("p", "div", "br", "tr", "li", "h1", "h2", "h3", "h4"):
+                      if self.skip == 0:
+                          self.parts.append("\\n")
+              def handle_endtag(self, tag):
+                  if tag in ("script", "style", "noscript", "svg") and self.skip:
+                      self.skip -= 1
+                  elif tag in ("p", "div", "tr", "li", "h1", "h2", "h3", "h4"):
+                      if self.skip == 0:
+                          self.parts.append("\\n")
+              def handle_data(self, data):
+                  if self.skip == 0 and data.strip():
+                      self.parts.append(data.strip())
+
+          output = Path("converted-markdown")
+          output.mkdir(exist_ok=True)
+          sources = sorted(Path(".").glob("*.webarchive"))
+          if not sources:
+              raise SystemExit("No root-level .webarchive files found")
+
+          for source in sources:
+              archive = plistlib.loads(source.read_bytes())
+              main = archive.get("WebMainResource", {})
+              data = main.get("WebResourceData", b"")
+              mime = main.get("WebResourceMIMEType", "unknown")
+              encoding = main.get("WebResourceTextEncodingName", "utf-8")
+              if not data:
+                  raise ValueError(f"No WebResourceData found in {source.name}")
+              document = data.decode(encoding or "utf-8", errors="replace")
+              parser = VisibleText()
+              parser.feed(document)
+              text = html.unescape("\\n".join(parser.parts))
+              text = re.sub(r"[ \\t]+", " ", text)
+              text = re.sub(r"\\n[ \\t]*\\n[ \\t]*\\n+", "\\n\\n", text).strip()
+              title_match = re.search(r"<title[^>]*>(.*?)</title>", document, re.I | re.S)
+              title = html.unescape(re.sub(r"<[^>]+>", "", title_match.group(1))).strip() if title_match else source.stem
+              longest = max((len(m.group(0)) for m in re.finditer(r"`+", text)), default=0)
+              fence = "`" * max(3, longest + 1)
+              target = output / (re.sub(r"[^A-Za-z0-9._-]+", "-", source.stem).strip("-") + ".md")
+              target.write_text(
+                  f"# {title}\\n\\n- **Source file:** `{source.name}`\\n- **MIME type:** `{mime}`\\n- **Use note:** Extracted from a Safari web archive; verify exact statutory wording against the archived source and current official publication.\\n\\n{fence}text\\n{text}\\n{fence}\\n",
+                  encoding="utf-8"
+              )
+              print(f"Converted {source.name} -> {target} ({len(text)} characters)")
+
+          index = output / "README.md"
+          existing = index.read_text(encoding="utf-8") if index.exists() else "# Converted source index\\n\\n"
+          additions = []
+          for target in sorted(output.glob("*.md")):
+              if target.name != "README.md" and target.stem in [re.sub(r"[^A-Za-z0-9._-]+", "-", p.stem).strip("-") for p in sources]:
+                  link = f"- [{target.stem}]({target.name})"
+                  if link not in existing:
+                      additions.append(link)
+          if additions:
+              index.write_text(existing.rstrip() + "\\n\\n## Web archives\\n\\n" + "\\n".join(additions) + "\\n", encoding="utf-8")
+          PY
+
+      - name: Commit converted files
+        run: |
+          if [[ -n "$(git status --porcelain converted-markdown)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add converted-markdown
+            git commit -m "Convert web archives to searchable Markdown"
+            git push
+          fi

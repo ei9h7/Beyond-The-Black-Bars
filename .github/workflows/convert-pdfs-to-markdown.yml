@@ -73,7 +73,7 @@ jobs:
                   method = "Text layer"
 
                   # Use OCR only where the page has little or no extractable text.
-                  if len(re.sub(r"\\s+", "", text)) < 60:
+                  if len(re.sub(r"\s+", "", text)) < 60:
                       try:
                           text_page = page.get_textpage_ocr(
                               language="eng", dpi=300, full=True
@@ -93,9 +93,17 @@ jobs:
                   if not text:
                       text = "_No text could be extracted from this page._"
 
+                  # Keep source text inside a fenced code block. Markdown parsers
+                  # must not reinterpret statutory clauses, subsection labels, or
+                  # numbered paragraphs as an auto-numbered list.
+                  longest_ticks = max(
+                      (len(match.group(0)) for match in re.finditer(r"`+", text)),
+                      default=0,
+                  )
+                  fence = "`" * max(3, longest_ticks + 1)
                   page_sections.append(
-                      f"## Page {page_number}\n\n"
-                      f"> Extraction: {method}\n\n{text}"
+                      f"## Source page {page_number} (extraction: {method})\n\n"
+                      f"{fence}text\n{text}\n{fence}"
                   )
 
               safe_stem = re.sub(r"[^A-Za-z0-9._-]+", "-", pdf_path.stem).strip("-")
